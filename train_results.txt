@@ -1,0 +1,18 @@
+subjects=68 windows=363 W=125 samples (5.0 s at 25.0 Hz assumed)
+
+Subject-level 10-fold x10 repeats, inner 5-fold group CV for hyperparameters
+set  model     MAE   (sd)   RMSE     R2  withinSD
+F1   mean    1.451  0.011  1.807 -0.032     0.000
+F1   ridge   1.463  0.014  1.817 -0.044     0.044
+F1   ols     1.463  0.017  1.802 -0.026     0.280
+F1   gbr     1.518  0.022  1.924 -0.171     0.210
+F1   mlp     6.670  0.091  7.747 -17.970     1.932
+F2   ridge   1.468  0.019  1.823 -0.051     0.055
+F2   ols     1.479  0.021  1.859 -0.093     0.207
+F2   gbr     1.467  0.017  1.861 -0.095     0.295
+F2   mlp     5.214  0.018  5.940 -10.153     1.106
+
+mean baseline MAE=1.451; best exportable (ridge) = ('F2', 'ridge') MAE=1.468
+NOTE: best model is NOT meaningfully better than predicting the training mean.
+final ridge alpha 1000 coef [ 0.065  0.01   0.035  0.031 -0.065 -0.062 -0.045 -0.03 ] intercept 12.819
+wrote hb_model.h
